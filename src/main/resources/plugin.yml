@@ -1,0 +1,11 @@
+name: NosmiAuction
+version: 1.0
+main: ru.nosmiworld.nosmiauction.NosmiAuction
+api-version: '1.21'
+depend: [Vault]
+author: NosmiWorld
+
+commands:
+  ah:
+    description: Аукцион в стиле FunTime
+    aliases: [auction, auc]
